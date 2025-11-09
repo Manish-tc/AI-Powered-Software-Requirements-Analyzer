@@ -1,0 +1,5 @@
+{
+  "name": "AI Software Requirements Analyzer major",
+  "description": "An intelligent system that uses AI to parse software requirements and automatically generate professional software engineering artifacts like SRS documents, UML diagrams, user stories, and more.",
+  "requestFramePermissions": []
+}
